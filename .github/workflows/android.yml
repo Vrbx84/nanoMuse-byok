@@ -90,7 +90,7 @@ jobs:
         working-directory: android/src/android
         run: |
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/$NDK_VERSION"
-          ./gradlew :app:assembleDebug --console=plain --no-daemon
+          ./gradlew :app:assembleDebug -PfridayVersionName=1.0.1-r${{ github.run_number }} -PfridayVersionCode=$((100 + ${{ github.run_number }})) --console=plain --no-daemon
 
       # Our unit tests (io.github.nanomuse.*: the guards, the hub client, the sandbox paths, the
       # strings' parity), plus the upstream provider and sandbox tests, the two OpenMinis packages
@@ -137,18 +137,18 @@ jobs:
           name: nanoMuse-debug-apk
       - name: Rename and checksum APK
         run: |
-          mv app-debug.apk "nanoMuse-BYOK-1.0.12-r${{ github.run_number }}-arm64.apk"
-          sha256sum "nanoMuse-BYOK-1.0.12-r${{ github.run_number }}-arm64.apk"
+          mv app-debug.apk "Friday-v1.0.1-r${{ github.run_number }}-arm64.apk"
+          sha256sum "Friday-v1.0.1-r${{ github.run_number }}-arm64.apk"
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.12-byok-r${{ github.run_number }}
-          name: nanoMuse BYOK v1.0.12-r${{ github.run_number }} (Full PRoot + Alpine + Hands)
+          tag_name: v1.0.1-friday-r${{ github.run_number }}
+          name: Friday v1.0.1-r${{ github.run_number }} (com.alam.friday · PRoot + Alpine + Hands)
           body: |
-            Full native **nanoMuse BYOK** Android ARM64 build (forked from `nano-muse/nanoMuse` `v1.0.12 Anchor`, GPL-3.0-or-later) with:
+            **Friday (`com.alam.friday`)** — Alam's rebranded & customized full Android ARM64 personal agent (GPL-3.0-or-later, built on OpenMinis/nanoMuse) (forked from `nano-muse/nanoMuse` `v1.0.12 Anchor`, GPL-3.0-or-later) with:
             - Embedded **PRoot + Alpine Linux** sandbox + **`rclone.aar`**
             - **Hands** Virtual Display GUI Operator (Shizuku / Wireless Debugging)
             - **Browser Automation** + **Sentinel Guard** (6-step risk, taint, vault, scoped grants)
             - **Hub & Sync** (`@Device` multi-device routing) + **Feed / Goals / Ideas / Dragon Avatar**
             - **33 BYOK Providers** (incl. Meta Model API `muse-spark-1.3`, OpenRouter, Gemini, Anthropic, OpenAI, DeepSeek, Groq, xAI, Kimi, Bailian, Ollama) + **ChatGPT / Claude / Gemini / Kimi / OpenRouter / xAI OAuth**
           make_latest: true
-          files: "nanoMuse-BYOK-*.apk"
+          files: "Friday-*.apk"

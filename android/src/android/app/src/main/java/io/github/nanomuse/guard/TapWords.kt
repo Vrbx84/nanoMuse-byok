@@ -7,7 +7,7 @@ package io.github.nanomuse.guard
  */
 object TapWords {
     val secretField = Regex(
-        "passw|pwd|密码|口令|verif|otp|一次性|验证码|校验码|动态码|短信码|sms.?code|auth.?code|security.?code|\\bpin\\b|captcha|图形码|cvv|cvc|安全码",
+        "passw|pwd|密码|口令|verif|otp|一次性|验证码|校验码|动态码|短信码|sms.?code|auth.?code|security.?code|पासवर्ड|ओटीपी|सत्यापन|कैप्चा|पिन|\\bpin\\b|captcha|图形码|cvv|cvc|安全码",
         RegexOption.IGNORE_CASE,
     )
     private val paymentSecretField = Regex(
@@ -15,15 +15,15 @@ object TapWords {
         RegexOption.IGNORE_CASE,
     )
     private val moneyTap = Regex(
-        "支付|付款|立即购买|确认购买|去支付|去付款|确认支付|结算|去结算|立即结算|下单|提交订单|确认订单|立即下单|确认下单|买单|充值|转账|打赏|购买|订阅|开通|续费|确认付款|立即支付|免密支付|极速支付|先用后付|一键购|拼单|发起拼单|去拼单|立即拼单|立即开团|参团|现在买|立即抢|马上抢|抢购|\\bpay\\b|pay now|payment|checkout|place order|buy now|purchase|(?<!un)subscribe|donate|transfer|top ?up|confirm order|complete order|confirm purchase|book now|reserve",
+        "支付|付款|立即购买|确认购买|去支付|去付款|确认支付|结算|去结算|立即结算|下单|提交订单|确认订单|立即下单|确认下单|买单|充值|转账|打赏|购买|订阅|开通|续费|确认付款|立即支付|免密支付|极速支付|先用后付|一键购|拼单|发起拼单|去拼单|立即拼单|立即开团|参团|现在买|立即抢|马上抢|抢购|\\bpay\\b|pay now|payment|checkout|place order|buy now|purchase|(?<!un)subscribe|donate|transfer|top ?up|confirm order|complete order|confirm purchase|book now|reserve|भुगतान|पेमेंट|ट्रांसफर|खरीदें|ऑर्डर|रिचार्ज",
         RegexOption.IGNORE_CASE,
     )
     private val destructiveTap = Regex(
-        "删除|移除|清空|注销|解绑|退订|取消订单|退款|\\bdelete\\b|\\bremove\\b|clear all|unsubscribe|deactivate|cancel order|\\brefund\\b|\\bdiscard\\b|\\berase\\b",
+        "删除|移除|清空|注销|解绑|退订|取消订单|退款|\\bdelete\\b|\\bremove\\b|clear all|unsubscribe|deactivate|cancel order|\\brefund\\b|\\bdiscard\\b|\\berase\\b|हटाएं|डिलीट|मिटाएं|रद्द",
         RegexOption.IGNORE_CASE,
     )
     private val outboundTap = Regex(
-        "^发送$|发送|发布|回复|投递|转发|评论|发表|发帖|提交|确认发送|\\bsend\\b|\\bpost\\b|\\bpublish\\b|\\breply\\b|\\bshare\\b|\\btweet\\b|\\bcomment\\b|\\bsubmit\\b|\\bapply\\b",
+        "^发送$|发送|发布|回复|投递|转发|评论|发表|发帖|提交|确认发送|\\bsend\\b|\\bpost\\b|\\bpublish\\b|\\breply\\b|\\bshare\\b|\\btweet\\b|\\bcomment\\b|\\bsubmit\\b|\\bapply\\b|भेजें|पोस्ट|प्रकाशित|शेयर|कमेंट|सबमिट",
         RegexOption.IGNORE_CASE,
     )
 

@@ -46,11 +46,11 @@ JAVA = MAIN / "java" / "com" / "openminis" / "app"
 RES = MAIN / "res"
 IOS = ROOT / "android" / "src" / "ios"
 
-APP_ID = "io.github.nanomuse.app"
-NAME = "nanoMuse"
+APP_ID = "com.alam.friday"
+NAME = "Friday"
 VERSION_NAME = "1.0.12"
 VERSION_CODE = 59
-REPO = "nano-muse/nanoMuse"
+REPO = "Vrbx84/nanoMuse-byok"
 REPO_URL = f"https://github.com/{REPO}"
 PRIVACY_URL = f"{REPO_URL}/blob/main/docs/privacy.md"
 

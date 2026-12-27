@@ -63,11 +63,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "io.github.nanomuse.app"
+        applicationId = "com.alam.friday"
         minSdk = 26
         targetSdk = 35
-        versionCode = 59
-        versionName = "1.0.12"
+        versionCode = (project.findProperty("fridayVersionCode") as? String)?.toIntOrNull() ?: 101
+        versionName = (project.findProperty("fridayVersionName") as? String)?.takeIf { it.isNotBlank() } ?: "1.0.1-friday"
 
         // nanoMuse: show the checkout and actual signing configuration on the About page.
         buildConfigField("String", "NM_REVISION", "\"$nanoMuseRevision\"")

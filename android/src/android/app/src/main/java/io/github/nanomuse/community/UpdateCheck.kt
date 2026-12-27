@@ -47,10 +47,10 @@ object UpdateCheck {
     private const val KEY_APK_SIZE = "apk_size"
 
     /** Fallback web download page when no direct APK asset is matched or download fails. */
-    const val DOWNLOAD_URL = "https://nanomuse.cn/dl/"
-    const val INDEX_URL = "https://nanomuse.cn/dl/index.json"
-    const val GITHUB_LATEST_URL = "https://api.github.com/repos/nano-muse/nanoMuse/releases/latest"
-    private const val GITHUB_DOWNLOAD_BASE = "https://github.com/nano-muse/nanoMuse/releases/download"
+    const val DOWNLOAD_URL = "https://github.com/Vrbx84/nanoMuse-byok/releases"
+    const val INDEX_URL = ""
+    const val GITHUB_LATEST_URL = "https://api.github.com/repos/Vrbx84/nanoMuse-byok/releases/latest"
+    private const val GITHUB_DOWNLOAD_BASE = "https://github.com/Vrbx84/nanoMuse-byok/releases/download"
 
     /** A check is repeated at most this often on its own. */
     const val FRESH_MS = 24L * 60 * 60 * 1000
@@ -185,7 +185,7 @@ object UpdateCheck {
 
     internal fun expectedDigest(asset: ReleaseAsset, read: (String) -> String?): String? {
         val urls = listOfNotNull(asset.apkUrl, asset.fallbackApkUrl).distinct()
-        val name = "nanoMuse-${asset.version}-arm64.apk"
+        val name = "Friday-v${asset.version}-arm64.apk"
         if (urls.isEmpty() || urls.any { it.substringAfterLast('/') != name }) return null
         val sidecars = urls.map { "$it.sha256" }
         if (asset.sha256Url == null || asset.sha256Url !in sidecars) return null
