@@ -68,9 +68,9 @@ class UpdateCheckTest {
         """.trimIndent()
         val rel = UpdateCheck.parseIndexRelease(index, supportedAbis = listOf("arm64-v8a"))!!
         assertEquals("1.0.12", rel.version)
-        assertEquals("https://nanomuse.cn/dl/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.apkUrl)
-        assertEquals("https://github.com/nano-muse/nanoMuse/releases/download/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.fallbackApkUrl)
-        assertEquals("https://nanomuse.cn/dl/v1.0.12/nanoMuse-1.0.12-arm64.apk.sha256", rel.sha256Url)
+        assertEquals("https://github.com/Vrbx84/nanoMuse-byok/releases/download/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.apkUrl)
+        assertEquals("https://github.com/Vrbx84/nanoMuse-byok/releases/download/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.fallbackApkUrl)
+        assertEquals("https://github.com/Vrbx84/nanoMuse-byok/releases/download/v1.0.12/nanoMuse-1.0.12-arm64.apk.sha256", rel.sha256Url)
         assertEquals(40745701L, rel.apkSize)
         assertEquals(
             "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
@@ -81,7 +81,7 @@ class UpdateCheckTest {
 
     @Test
     fun publisherChecksumMustMatchThisTargetEvenOnResume() {
-        val name = "nanoMuse-1.0.12-arm64.apk"
+        val name = "Friday-v1.0.12-arm64.apk"
         val url = "https://nanomuse.cn/dl/v1.0.12/$name"
         val backup = "https://example.invalid/$name"
         val asset = UpdateCheck.ReleaseAsset("1.0.12", url, backup, "$url.sha256", 3L)

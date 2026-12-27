@@ -47,7 +47,7 @@ object UpdateCheck {
     private const val KEY_APK_SIZE = "apk_size"
 
     /** Fallback web download page when no direct APK asset is matched or download fails. */
-    const val DOWNLOAD_URL = "https://github.com/Vrbx84/nanoMuse-byok/releases"
+    const val DOWNLOAD_URL = "https://github.com/Vrbx84/nanoMuse-byok/releases/download/"
     const val INDEX_URL = ""
     const val GITHUB_LATEST_URL = "https://api.github.com/repos/Vrbx84/nanoMuse-byok/releases/latest"
     private const val GITHUB_DOWNLOAD_BASE = "https://github.com/Vrbx84/nanoMuse-byok/releases/download"
