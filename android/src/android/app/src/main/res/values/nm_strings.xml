@@ -7,7 +7,7 @@
     <string name="nm_about_upstream">Based on OpenMinis 1.13</string>
     <string name="nm_about_upstream_detail">GPL-3.0 · modified since 2026-09-24 · source on GitHub</string>
     <string name="nm_about_trademark">Not affiliated with Meta</string>
-    <string name="nm_about_trademark_detail">Muse is a trademark of Meta Platforms, Inc. Friday (com.alam.friday) is Alam's customized GPL-3.0-or-later fork of nanoMuse.</string>
+    <string name="nm_about_trademark_detail">Muse is a trademark of Meta Platforms, Inc. Friday (com.alam.friday) is Alam\'s customized GPL-3.0-or-later fork of nanoMuse.</string>
 
     <!-- Chat header -->
     <string name="nm_avatar_content_description">Your agent. Tap to change its name, icon or style.</string>
